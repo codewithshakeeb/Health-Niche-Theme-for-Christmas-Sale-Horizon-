@@ -1,0 +1,28 @@
+{%- comment -%}
+  Custom robots.txt extending Shopify's default groups to block faceted filter/sort/search crawl bloat
+  while explicitly permitting major AI search & answer crawlers.
+{%- endcomment -%}
+
+{{ robots.default_groups }}
+
+User-agent: *
+Disallow: /*?sort_by=*
+Disallow: /*?grid=*
+Disallow: /*?filter.*
+Disallow: /search
+Disallow: /cart
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /

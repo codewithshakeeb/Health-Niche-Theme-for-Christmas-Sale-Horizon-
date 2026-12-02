@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "frontend-design": {
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "shopify": {
+      "commit": "11ec2fffa6381d9b9e0c0a33ef0d4f6a311e665d",
+      "computedHash": "707c15372fd58a8fda8a8ad40e430832043acbd927db29529031155d5610c163",
+      "skillPath": "skills/shopify/SKILL.md",
+      "source": "Shopify/Shopify-AI-Toolkit",
+      "sourceType": "github"
+    },
+    "ucp": {
+      "commit": "11ec2fffa6381d9b9e0c0a33ef0d4f6a311e665d",
+      "computedHash": "b07c00c8efca2a931f3e4bff45d4f4fd1af796821240f5e952140bc7c7066b49",
+      "skillPath": "skills/ucp/SKILL.md",
+      "source": "Shopify/Shopify-AI-Toolkit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,9 @@
+# Ignore local AI assistant / workspace tooling directories
+.*/
+!.gitignore
+!.shopifyignore
+skills/
+data/
+node_modules/
+.DS_Store
+Thumbs.db

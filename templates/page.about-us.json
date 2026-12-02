@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "about": {
+      "type": "healtence-about-page",
+      "settings": {
+        "heading": "About Healtence",
+        "subtitle": "At-home ergonomic support, compression, and hot/cold comfort essentials operated by Kinwood LLC in Daniels, West Virginia.",
+        "support_email": "support@healtence.com"
+      }
+    }
+  },
+  "order": [
+    "about"
+  ]
+}

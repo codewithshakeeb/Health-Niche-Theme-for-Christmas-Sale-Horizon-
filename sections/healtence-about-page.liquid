@@ -1,0 +1,99 @@
+{%- comment -%}
+  Healtence About Us Page Section
+  Provides transparent E-E-A-T entity details for Kinwood LLC, product quality standards,
+  customer support, and a clear non-medical wellness disclaimer.
+{%- endcomment -%}
+
+<section class="healtence-about page-width" aria-labelledby="about-heading-{{ section.id }}" style="padding-block: 48px 64px; max-width: 82ch;">
+  {% render 'breadcrumbs' %}
+
+  <header style="margin-bottom: 32px;">
+    <h1 id="about-heading-{{ section.id }}" style="margin: 0 0 12px; font-size: clamp(1.75rem, 3vw, 2.5rem);">
+      {{ section.settings.heading | default: page.title | default: 'About Healtence' }}
+    </h1>
+    <p style="margin: 0; font-size: 1.05rem; line-height: 1.6; color: var(--color-foreground-muted, #4b5563);">
+      {{ section.settings.subtitle | default: 'At-home ergonomic support, compression, and hot/cold comfort essentials operated by Kinwood LLC in Daniels, West Virginia.' }}
+    </p>
+  </header>
+
+  {%- if page.content != blank -%}
+    <div class="rte" style="margin-bottom: 32px; line-height: 1.65;">
+      {{ page.content }}
+    </div>
+  {%- endif -%}
+
+  <div class="about-grid" style="display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-bottom: 32px;">
+    <article style="padding: 20px; border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; background: var(--color-background-secondary, #f9fafb);">
+      <h2 style="margin: 0 0 10px; font-size: 1.2rem;">Operator Identity</h2>
+      <p style="margin: 0; line-height: 1.6;">
+        <strong>Healtence</strong> is operated by <strong>Kinwood LLC</strong>.<br>
+        228 Boarstall Lane, Daniels, WV 25832, United States.
+      </p>
+    </article>
+
+    <article style="padding: 20px; border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; background: var(--color-background-secondary, #f9fafb);">
+      <h2 style="margin: 0 0 10px; font-size: 1.2rem;">Product Sourcing &amp; Quality Standards</h2>
+      <p style="margin: 0; line-height: 1.6;">
+        We curate breathable compression sleeves, ergonomic lumbar and cervical supports, and everyday heat/cold recovery tools selected for practical home use, clear sizing, and durable materials.
+      </p>
+    </article>
+
+    <article style="padding: 20px; border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; background: var(--color-background-secondary, #f9fafb);">
+      <h2 style="margin: 0 0 10px; font-size: 1.2rem;">Customer Support</h2>
+      <p style="margin: 0; line-height: 1.6;">
+        Email: <a href="mailto:{{ section.settings.support_email | default: 'support@healtence.com' }}">{{ section.settings.support_email | default: 'support@healtence.com' }}</a><br>
+        Hours: Monday–Friday, replies within 24 business hours.<br>
+        Free US shipping on orders $50+ ($4.90 flat rate under $50) &amp; 30-day returns.
+      </p>
+    </article>
+  </div>
+
+  <aside class="about-wellness-disclaimer" role="note" aria-label="Non-Medical Wellness Disclaimer" style="padding: 16px 20px; border-left: 4px solid #1B4A12; background: #f4f7f6; border-radius: 6px; font-size: 0.925rem; line-height: 1.6;">
+    <strong>Non-Medical Wellness Disclaimer:</strong> Healtence products and educational guides are intended for general wellness, comfort, and relaxation purposes only. They are not medical devices and are not intended to diagnose, treat, cure, or prevent any disease or medical condition. Always consult a qualified healthcare professional regarding persistent symptoms or medical concerns.
+  </aside>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": {{ page.title | default: 'About Healtence' | json }},
+  "url": "{{ shop.url }}{{ page.url | default: '/pages/about-us' }}",
+  "mainEntity": {
+    "@id": "{{ shop.url }}/#organization"
+  }
+}
+</script>
+
+{% schema %}
+{
+  "name": "Healtence About Us",
+  "tag": "section",
+  "class": "section-healtence-about",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "About Healtence"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "At-home ergonomic support, compression, and hot/cold comfort essentials operated by Kinwood LLC in Daniels, West Virginia."
+    },
+    {
+      "type": "text",
+      "id": "support_email",
+      "label": "Support Email",
+      "default": "support@healtence.com"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Healtence About Us"
+    }
+  ]
+}
+{% endschema %}
